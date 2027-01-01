@@ -23,7 +23,7 @@ I'm an aspiring Electrical Engineer passionate about exploring the intersection 
 
 ### 📫 How to Reach Me
 
-- 💼 LinkedIn: [Your LinkedIn Profile]([YOUR_LINKEDIN_URL](https://www.linkedin.com/in/aadithya-srihari-srinivasan-1b0267379?utm_source=share_via&utm_content=profile&utm_medium=member_android))
+- 💼 LinkedIn: [Your LinkedIn Profile]((https://www.linkedin.com/in/aadithya-srihari-srinivasan-1b0267379?utm_source=share_via&utm_content=profile&utm_medium=member_android))
 - 🐙 GitHub: [Aadithya-Srihari-S](https://github.com/YOUR_USERNAME)
 
 ---
