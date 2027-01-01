@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi there! 👋 I'm Aadithya Srihari S
 
-<!--
-**Aadithya-Srihari-S/Aadithya-Srihari-S** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **Electrical and Electronics Engineering Student | VIT Chennai**
 
-Here are some ideas to get you started:
+I'm an aspiring Electrical Engineer passionate about exploring the intersection of electrical engineering, electronics, automation, and emerging technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🔭 What I'm Currently Working On
+
+- ⚡ **Four-Quadrant DC Drive:** Exploring speed control, regenerative braking, and energy recovery in DC motor drives.
+- 🚗 **Smart EV Charging:** Developing an intelligent charging system with dynamic load balancing.
+- 🤖 **Edge AI for Motor Fault Detection:** Exploring intelligent sensor systems for predictive maintenance.
+
+### 🛠️ Tools & Technologies
+
+**Programming & Simulation**
+- MATLAB & Simulink
+- Embedded C
+- Python, Java & C++
+- KiCad
+- LabView
+
+### 📫 How to Reach Me
+
+- 💼 LinkedIn: [Your LinkedIn Profile]([YOUR_LINKEDIN_URL](https://www.linkedin.com/in/aadithya-srihari-srinivasan-1b0267379?utm_source=share_via&utm_content=profile&utm_medium=member_android))
+- 🐙 GitHub: [Aadithya-Srihari-S](https://github.com/YOUR_USERNAME)
+
+---
+
+⭐ *Always learning, experimenting, and building something new.*
